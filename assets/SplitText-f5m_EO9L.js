@@ -1,0 +1,1 @@
+export{t as SplitText,t as default}from"./SplitText-BOzMVKL-.js";
